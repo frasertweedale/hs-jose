@@ -136,7 +136,7 @@ test-suite tests
     , time
     , network-uri
     , crypton-x509
-    , pem
+    , crypton-pem
 
     , concise
     , jose
